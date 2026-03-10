@@ -1,0 +1,119 @@
+/* Box sizing */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Remove default margins */
+
+* {
+    margin: 0;
+}
+
+/* Allow percentage heights */
+
+html,
+body {
+    height: 100%;
+}
+
+/* Improve text rendering */
+
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Remove list styles */
+
+ul,
+ol {
+    list-style: none;
+}
+
+/* Remove default link styles */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Media elements behave predictably */
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* Form elements inherit font */
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* Remove button styles */
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Prevent textarea resize issues */
+
+textarea {
+    resize: vertical;
+}
+
+/* Table fixes */
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Headings don't carry browser font sizes */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: inherit;
+    font-size: inherit;
+}
+
+/* Remove default fieldset styles */
+
+fieldset {
+    border: none;
+}
+
+/* Improve text wrapping */
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+
+
+
+
+
+

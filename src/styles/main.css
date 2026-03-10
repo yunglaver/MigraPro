@@ -1,0 +1,139 @@
+@import "reset.css";
+
+.top-header {
+
+    background-color: #EAF1F6;
+    width: 1170px;
+    border-left: 1px solid #2F53AC;
+    border-right: 1px solid #2F53AC;
+    height: 66px;
+}
+
+#app {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.top-header__container {
+    display: flex;
+    justify-content: space-between;
+    width: 1110px;
+    align-items: center
+}
+
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.top-header__logo {
+
+}
+
+.top-header__rating {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100px;
+    height: 42px;
+}
+
+.stars-container {
+    display: flex;
+    width: 89px;
+    height: 12px;
+    justify-content: space-between;
+}
+
+.rating-text {
+    width: 100px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+}
+
+.top-header__divider {
+    width: 1px;
+    height: 24px;
+    background: #3551AC;
+}
+
+.top-header__socials {
+    display: flex;
+    width: 56px;
+    height: 24px;
+    justify-content: space-between;
+}
+
+.top-header__contact-info {
+    display: flex;
+    align-items: center;
+    width: 366px;
+    justify-content: space-between;
+}
+
+.top-header__contact {
+    display: flex;
+    width: 147px;
+
+}
+
+.top-header__mobile-phone {
+    font-family: Arial, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.top-header__schedule-text {
+    font-family: Arial, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #2154B2;
+}
+
+.top-header__schedule {
+    display: flex;
+    width: 127px;
+    justify-content: space-between;
+}
+
+.top-header__contact-wrapper {
+    width: 278px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.top-header__schedule-dot {
+    width: 2px;
+}
+
+.top-header__consult-btn {
+    width: 232px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: #CC0A0A;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    color: #FFFFFF;
+    line-height: 24px;
+    cursor: pointer;
+
+}
+
+/* hover */
+.top-header__consult-btn:hover {
+    background: #9f0000;
+}
+
+/* клик */
+.top-header__consult-btn:active {
+    background: #b31313;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
