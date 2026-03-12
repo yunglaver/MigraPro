@@ -5,7 +5,7 @@ export const defaultContent = {
     'МиграПро — миграционные услуги в Москве и Московской области: РВП, ВНЖ, гражданство и юридическая поддержка.',
   blockOrder: ['header', 'hero', 'features', 'offers', 'services', 'footer'],
   header: {
-    logoSrc: '/src/styles/images/logo.png',
+    logoSrc: '/src/styles/images/logo.svg',
     logoAlt: 'МиграПро',
     starsSrc: '/src/styles/images/star.svg',
     ratingText: 'Наш рейтинг\nна основе Яндекс',
@@ -81,7 +81,7 @@ export const defaultContent = {
     cardIconSrc: '/src/styles/images/vector-link.svg'
   },
   footer: {
-    logoSrc: '/src/styles/images/logo.png',
+    logoSrc: '/src/styles/images/logo.svg',
     nav: [
       'Услуги иностранным гражданам',
       'Отмена депортации',
