@@ -141,6 +141,16 @@
   padding-top: 12px;
 }
 
+.footer__messengers {
+  display: flex;
+  gap: 8px;
+}
+
+.footer__help-btn {
+  width: 240px;
+  height: 44px;
+}
+
 @media (max-width: 900px) {
   .footer {
     border-radius: 0;

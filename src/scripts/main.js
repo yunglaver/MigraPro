@@ -78,7 +78,14 @@ function renderHeader(data, footer) {
       <div class="header__top">
         <img class="header__logo" src="${esc(data.logoSrc)}" alt="${esc(data.logoAlt)}" />
         <div class="header__rating">
-          <img src="${esc(data.starsSrc)}" alt="Рейтинг" />
+          <div class="header__stars">
+            <img src="${esc(data.starsSrc)}" alt="Рейтинг" />
+            <img src="${esc(data.starsSrc)}" alt="Рейтинг" />
+            <img src="${esc(data.starsSrc)}" alt="Рейтинг" />
+            <img src="${esc(data.starsSrc)}" alt="Рейтинг" />
+            <img src="${esc(data.starsSrc)}" alt="Рейтинг" />
+          </div>
+
           <p>${esc(data.ratingText).replaceAll('\n', '<br/>')}</p>
         </div>
         <div class="header__line"></div>
@@ -228,28 +235,40 @@ function renderFooter(data) {
           <p>${esc(data.address)}</p>
           <p>${esc(data.workTime)}</p>
           <p>${esc(data.phone)}</p>
-        </div>
-
-        <div class="footer__social">
-          <p>${esc(data.socialTitle)}</p>
-          <div class="footer__social-icons">${(data.socialIcons || [])
-            .map((icon) => `<img src="${esc(icon)}" alt="" />`)
-            .join('')}</div>
-        </div>
-
-        <div class="footer__actions">
-          <button class="btn btn--red" type="button">${esc(data.specialistButton)}</button>
-          <div class="footer__gov-links">
-            ${(data.govLinks || [])
-              .map(
-                (link) => `
-              <span><img src="${esc(data.govIconSrc)}" alt="" />${esc(link)}</span>
-            `
-              )
-              .join('')}
+                    <div class="footer__messengers">
+           <img src="${esc(data.whatsappSrc)}" alt="WhatsApp" />
+           <img src="${esc(data.telegramSrc)}" alt="Telegram" />
           </div>
         </div>
+        <div class="footer__social">
+        <p>${esc(data.socialTitle)}</p>
+        <div class="footer__social-icons">${(data.socialIcons || [])
+      .map((icon) => `<img src="${esc(icon)}" alt="" />`)
+      .join('')}</div>
+        </div>
+                <div class="footer__actions">
+        
+          <button class="btn btn--red footer__help-btn" type="button">${esc(data.specialistButton)}</button>
+        <div class="footer__gov-links">
+            ${(data.govLinks || [])
+      .map(
+          (link) => `
+        <span>
+          <img src="${esc(link.icon)}" alt="" />
+          ${esc(link.text)}
+        </span>
+      `
+      )
+      .join('')}
+        </div>
+          
+        </div>
       </div>
+
+      
+
+
+      
 
       <p class="footer__legal">${esc(data.legal)}</p>
       <p class="footer__seo">${esc(data.seoLine)}</p>

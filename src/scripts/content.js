@@ -5,9 +5,9 @@ export const defaultContent = {
     'МиграПро — миграционные услуги в Москве и Московской области: РВП, ВНЖ, гражданство и юридическая поддержка.',
   blockOrder: ['header', 'hero', 'features', 'offers', 'services', 'footer'],
   header: {
-    logoSrc: 'https://www.figma.com/api/mcp/asset/c94d3ef9-542f-4ad7-ad7b-c21240f89fea',
+    logoSrc: '/src/styles/images/logo.png',
     logoAlt: 'МиграПро',
-    starsSrc: 'https://www.figma.com/api/mcp/asset/b8023075-cfc8-443a-96ce-421e2366f6c0',
+    starsSrc: '/src/styles/images/star.svg',
     ratingText: 'Наш рейтинг\nна основе Яндекс',
     whatsappSrc: '/src/styles/images/socials-whatsapp.svg',
     telegramSrc: '/src/styles/images/socials-telegram.svg',
@@ -24,7 +24,7 @@ export const defaultContent = {
       'Отмена депортации',
       'Информация'
     ],
-    menuArrowSrc: 'https://www.figma.com/api/mcp/asset/8cd58aa8-932b-4616-aaf2-79245901f92c'
+    menuArrowSrc: '/src/styles/images/vector.svg'
   },
   hero: {
     titleLine1: 'Миграционные услуги',
@@ -40,15 +40,15 @@ export const defaultContent = {
   },
   features: [
     {
-      iconSrc: 'https://www.figma.com/api/mcp/asset/10a6bd2e-0d85-4c9e-b858-197821f71d66',
+      iconSrc: '/src/styles/images/feature_icon_1.svg',
       text: 'Опытные специалисты'
     },
     {
-      iconSrc: 'https://www.figma.com/api/mcp/asset/a7501ffe-3270-4825-b80d-b35bcbdc28bc',
+      iconSrc: '/src/styles/images/feature_icon_2.svg',
       text: 'Комплексная юридическая поддержка'
     },
     {
-      iconSrc: 'https://www.figma.com/api/mcp/asset/2b2c6db8-2f1b-4328-9cdb-0362074c6d6c',
+      iconSrc: '/src/styles/images/feature_icon_3.svg',
       text: 'Гарантия правильности оформления'
     }
   ],
@@ -78,10 +78,10 @@ export const defaultContent = {
       'Запись в миграционный центр Сахарово',
       'Наличие исполнительных производств'
     ],
-    cardIconSrc: 'https://www.figma.com/api/mcp/asset/792d23c8-f252-477a-ac3b-8ed58f7598b0'
+    cardIconSrc: '/src/styles/images/vector-link.svg'
   },
   footer: {
-    logoSrc: 'https://www.figma.com/api/mcp/asset/c94d3ef9-542f-4ad7-ad7b-c21240f89fea',
+    logoSrc: '/src/styles/images/logo.png',
     nav: [
       'Услуги иностранным гражданам',
       'Отмена депортации',
@@ -122,17 +122,33 @@ export const defaultContent = {
     workTime: 'Ежедневно с 09:00 до 18:00',
     phone: '+7 (495) 127-23-87',
     socialTitle: 'Мы в соц.сетях:',
+    whatsappSrc: '/src/styles/images/socials-whatsapp.svg',
+    telegramSrc: '/src/styles/images/socials-telegram.svg',
     socialIcons: [
-      'https://www.figma.com/api/mcp/asset/7d318b9f-3ab8-4cbd-8574-bae592c9f5f1',
-      'https://www.figma.com/api/mcp/asset/181e2fd2-2beb-4fa0-960e-8a235ebf572c',
-      'https://www.figma.com/api/mcp/asset/ea8c8d57-532e-443e-a192-c2390049afa7',
-      'https://www.figma.com/api/mcp/asset/8b7ed695-859f-4d70-b68e-3cd547fc22e1',
-      'https://www.figma.com/api/mcp/asset/750f07a3-45ab-4f0e-bde6-93ee520df446',
-      'https://www.figma.com/api/mcp/asset/b9a4371b-c97d-4134-86a5-d138f7a68b36'
+      '/src/styles/images/vk_icon.svg',
+      '/src/styles/images/dzen_icon.svg',
+      '/src/styles/images/youtube_icon.svg',
+      '/src/styles/images/rutube_icon.svg',
+      '/src/styles/images/ok_icon.svg',
+      '/src/styles/images/tg_icon.svg'
     ],
     specialistButton: 'Помощь специалиста',
-    govLinks: ['Правительство МО', 'Госуслуги МО', 'Портал Госуслуг'],
-    govIconSrc: 'https://www.figma.com/api/mcp/asset/0d8a5d05-05d3-4cd2-acab-86fee6cf934c',
+    govLinks: [
+      {
+        text: 'Правительство МО',
+        icon: '/src/styles/images/g_icon.svg'
+      },
+      {
+        text: 'Госуслуги МО',
+        icon: '/src/styles/images/g_icon.svg'
+      },
+      {
+        text: 'Портал Госуслуг',
+        icon: '/src/styles/images/gosuslugi_icon.svg'
+      }
+    ],
+    govIconSrc: '/src/styles/images/g_icon.svg',
+    gosuslugiIconSrc: '/src/styles/images/gosuslugi_icon.svg',
     legal: 'ООО “Трудовой консультант” ИНН 772601001',
     seoLine:
       'Сео продвижение сайтов и комплексный маркетинг. Заказать рекламу в интернете. Заказать создание сайтов.'
