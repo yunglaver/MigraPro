@@ -96,6 +96,10 @@
 
 }
 
+.hero__cta {
+  width: min(64vw, 100%);
+}
+
 @media (max-width: 1200px) {
   .hero {
     display: grid;
@@ -178,6 +182,7 @@
             calc(283px + 277 * ((100vw - 375px) / 905)),
             560px
     );
+
   }
 
 
@@ -239,7 +244,7 @@
   }
 
   .hero__cta {
-    width: 61.33333vw;
+    width: 63.33333vw;
     height: 11.933vw;
     bottom: 0px;
     font-size: clamp(16px, 4.27vw, 24px);
