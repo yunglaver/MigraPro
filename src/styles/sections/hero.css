@@ -90,14 +90,10 @@
   width: min(370px, 31.6%);
   min-height: 40px;
   height: 40px;
-  font-size: 22px;
+  font-size: 16px;
   line-height: 40px;
   letter-spacing: 0.3px;
 
-}
-
-.hero__cta {
-  width: min(64vw, 100%);
 }
 
 @media (max-width: 1200px) {
@@ -140,7 +136,7 @@
     transform: none;
     width: 64.33333vw;
     height: 16.33333vw;
-    font-size: clamp(16px, 4.27vw, 24px);
+    font-size: clamp(16px, 4.27vw, 50px);
     line-height: 24px;
     letter-spacing: 0;
     margin-left: auto;
