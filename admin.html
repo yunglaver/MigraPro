@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/styles/reset.css" />
+    <link rel="stylesheet" href="/src/styles/admin.css" />
+    <script type="module" src="/src/scripts/admin.js" defer></script>
+    <title>Админка MigraPro</title>
+  </head>
+  <body>
+    <main class="admin">
+      <header class="admin__header">
+        <h1>Админка MigraPro</h1>
+        <a href="/index.html" target="_blank" rel="noreferrer">Открыть сайт</a>
+      </header>
+
+      <section class="admin__section">
+        <h2>SEO</h2>
+        <label class="admin__field">
+          <span>Meta Description</span>
+          <textarea id="meta-description" rows="3"></textarea>
+        </label>
+      </section>
+
+      <section class="admin__section">
+        <h2>Порядок блоков</h2>
+        <div id="block-order"></div>
+      </section>
+
+      <section class="admin__section">
+        <h2>Контент (тексты и изображения)</h2>
+        <p class="admin__hint">Редактируйте поля ниже. Поддерживаются строки, числа, списки и вложенные объекты.</p>
+        <div id="dynamic-fields" class="admin__fields"></div>
+      </section>
+
+      <footer class="admin__footer">
+        <button id="save" type="button">Сохранить</button>
+        <button id="reset" type="button" class="admin__secondary">Сбросить</button>
+      </footer>
+      <p id="status" class="admin__status" aria-live="polite"></p>
+    </main>
+  </body>
+</html>

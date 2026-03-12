@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1c2333;
+}
+
+.admin {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 10%);
+  display: grid;
+  gap: 16px;
+}
+
+.admin__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin__header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.admin__header a {
+  color: #2154b2;
+}
+
+.admin__section {
+  border: 1px solid #dbe3f0;
+  border-radius: 10px;
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.admin__section h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.admin__field {
+  display: grid;
+  gap: 6px;
+}
+
+.admin__field span {
+  font-size: 14px;
+  color: #4b5a79;
+}
+
+.admin textarea,
+.admin input {
+  border: 1px solid #b7c4dd;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 42px;
+  width: 100%;
+}
+
+.admin textarea {
+  min-height: 90px;
+}
+
+.admin__hint {
+  margin: 0;
+  color: #4b5a79;
+  font-size: 14px;
+}
+
+.admin__fields {
+  display: grid;
+  gap: 10px;
+}
+
+.admin__group {
+  border: 1px dashed #d1dcee;
+  border-radius: 8px;
+  padding: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+.admin__group-title {
+  margin: 0;
+  font-size: 14px;
+  color: #4b5a79;
+}
+
+.admin__order-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px;
+  border: 1px solid #dbe3f0;
+  border-radius: 8px;
+}
+
+.admin__order-row strong {
+  flex: 1;
+}
+
+.admin button {
+  min-height: 40px;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #2154b2;
+  color: #fff;
+  cursor: pointer;
+}
+
+.admin__footer {
+  display: flex;
+  gap: 8px;
+}
+
+.admin__secondary {
+  background: #667089;
+}
+
+.admin__status {
+  min-height: 20px;
+  margin: 0;
+  color: #1f6f43;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .admin {
+    padding: 12px;
+  }
+
+  .admin__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .admin__order-row {
+    flex-wrap: wrap;
+  }
+}

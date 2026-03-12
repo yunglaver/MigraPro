@@ -66,6 +66,8 @@ button {
     background: none;
     border: none;
     cursor: pointer;
+    padding-block: 0;
+    padding-inline: 0;
 }
 
 /* Prevent textarea resize issues */

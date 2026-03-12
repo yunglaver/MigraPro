@@ -1,0 +1,60 @@
+:root {
+  --surface: #ffffff;
+  --bg-soft: #eaf1f6;
+  --line: #2154b2;
+  --text: rgba(0, 0, 0, 0.87);
+  --muted: rgba(0, 0, 0, 0.54);
+  --blue: #2154b2;
+  --blue-dark: #1a4fb0;
+  --red: #cc0a0a;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: #f9f9f9;
+}
+
+#app {
+  width: min(100%, 1280px);
+  margin: 0 auto;
+}
+
+.page {
+  display: grid;
+  gap: clamp(24px, 3.9vw, 50px);
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  min-height: 44px;
+  color: #fff;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.75px;
+  cursor: pointer;
+}
+
+.btn--red {
+  background: var(--red);
+}
+
+.btn--blue {
+  background: linear-gradient(180deg, var(--blue), var(--blue-dark));
+}
+
+.btn:hover {
+  background-color: #a80000;
+}
+
+@media (max-width: 900px) {
+  #app {
+    padding: 0;
+    background: #fff;
+  }
+}
+
+

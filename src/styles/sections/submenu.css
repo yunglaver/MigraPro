@@ -1,0 +1,135 @@
+.mobile-submenu {
+  display: none;
+}
+
+@media (max-width: 1045px) {
+  .mobile-submenu.is-open {
+    display: block;
+    border-bottom: 1px solid #e6e6e6;
+    background: #fff;
+  }
+
+  .mobile-submenu__buttons {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    border-bottom: 1px solid #f0f0f0;
+    background-color: #EAF1F6;
+
+  }
+
+  .mobile-submenu__cta {
+    width: 232px;
+  }
+
+  .mobile-submenu__consult-btn {
+    height: 40px;
+    min-height: 40px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 0.12px;
+    white-space: nowrap;
+  }
+
+  .mobile-submenu__menu {
+    display: grid;
+  }
+
+  .mobile-submenu__catalog,
+  .mobile-submenu__catalog-link {
+    min-height: 56px;
+    border: none;
+    border-bottom: 1px solid #f0f0f0;
+    background: #fff;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    color: #313131;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .mobile-submenu__catalog img,
+  .mobile-submenu__catalog-link img {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.2s ease;
+  }
+
+  .mobile-submenu__catalog.is-open img {
+    transform: rotate(180deg);
+  }
+
+  .mobile-submenu__catalog-content {
+    display: none;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 16px;
+    gap: 16px;
+    background: #fafafa;
+  }
+
+  .mobile-submenu__catalog-content.is-open {
+    display: grid;
+  }
+
+  .mobile-submenu__group h4 {
+    margin: 0 0 8px;
+    font-family: Inter, Arial, sans-serif;
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .mobile-submenu__group ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 4px;
+  }
+
+  .mobile-submenu__group li {
+    font-family: Inter, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.44px;
+  }
+
+  .mobile-submenu__social-row {
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 32px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .mobile-submenu__social-row img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .mobile-submenu__contacts {
+    padding: 16px;
+    display: grid;
+    gap: 16px;
+    background: #EAF1F6;
+  }
+
+  .mobile-submenu__contacts p {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    color: var(--muted);
+  }
+}
